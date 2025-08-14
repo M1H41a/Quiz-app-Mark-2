@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div id="category-screen">
+    <h1>Select a Category</h1>
+    <div id="categories">
+      <button data-category="cars" id="Cars-button">Cars 🏎️۪</button>
+      <button data-category="movies" id="Movies-button">Movies 🎬</button>
+      <button data-category="games" id="Games-button">Games 🎮</button>
+      <button data-category="history" id="History-button">History 📜</button>
+      <button data-category="nature" id="Nature-button">Nature 🏞️</button>
+      <button data-category="general" id="General-button">General 🌎 <br>(creator's choice)</button>
+
+    </div>
+  </div>
+
+    <div class="container">
+        <div id="quiz-box">
+            <h2 id="question">Question text will go here</h2>
+            <div id="answer-buttons" class="btn-container"></div>
+            <div id="progress">Question 1 of 10</div>
+            <button id="next">Next</button>
+
+        </div>
+    </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
